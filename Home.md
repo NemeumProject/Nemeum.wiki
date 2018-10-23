@@ -1,7 +1,7 @@
 # Nemeum
 
 ## Sprint Planning
-# Sprint Planing Title (YY-MM-YYYY)
+### Sprint Planing 1 (23-10-2018)
 
 | Assistant  | Role  |  
 |---|---|
@@ -12,7 +12,7 @@
 | Fran | Android Developer  |   
 
 
-## Spring Planing Overview
+#### Spring Planing Overview
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
 

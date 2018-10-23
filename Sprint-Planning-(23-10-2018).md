@@ -16,6 +16,8 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Fran  | Architecture  |   
+| Rafael |  Data model |  
+| Antonio |  Product Backlog |
+| Antony |  Use Cases | 
+| Maju |  Navigation (GUI) |   

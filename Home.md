@@ -1,6 +1,7 @@
 # Nemeum
 
 ## Sprint Planning
+
 ### Sprint Planing 1 (23-10-2018)
 
 | Assistant  | Role  |  

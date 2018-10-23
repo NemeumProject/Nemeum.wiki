@@ -29,7 +29,13 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | Maju |  Navigation (GUI) |   
 
 ## Daily Meetings
-
+**10/20/2018: Creationg and editing of user stories**
+  This meeting we checked the user stories created previously in class, these were edited and done to be included in the sprits.
+**10/21/2018: Sprints creation**
+ Tis meeting we defined the distribution of the sprints taking in main the priority, functionality and according to Android knowledge so far.
+**10/22/2018: Focus Group**
+The target of the meeting was to define an initial data model and architecture after told the requirements to the professors.
+10/23/2018:
 ## Sprint Reviews
 
 ## Sprint Restrospective

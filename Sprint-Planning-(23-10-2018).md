@@ -2,7 +2,7 @@
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
+| Rafael  | Android Developer  |   
 | XXXXX |  Front-End Expert |  
 | Antony |  Scrum Master |  
 

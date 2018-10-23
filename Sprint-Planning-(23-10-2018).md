@@ -4,7 +4,7 @@
 |---|---|
 | XXXXX  | Developer  |   
 | XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Antony |  Scrum Master |  
 
 
 ## Spring Planing Overview

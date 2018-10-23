@@ -3,8 +3,10 @@
 | Assistant  | Role  |  
 |---|---|
 | Rafael  | Android Developer  |   
-| XXXXX |  Front-End Expert |  
+| Maju |  Designer |  
 | Antony |  Scrum Master |  
+| Antonio | Android Developer | 
+| Fran | Android Developer  |   
 
 
 ## Spring Planing Overview

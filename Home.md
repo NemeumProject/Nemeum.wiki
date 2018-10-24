@@ -37,7 +37,8 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 **10/22/2018: Focus Group**
 The target of the meeting was to define an initial data model and architecture after told the requirements to the professors.
-10/23/2018:
+
+**10/23/2018:
 ## Sprint Reviews
 
 ## Sprint Restrospective

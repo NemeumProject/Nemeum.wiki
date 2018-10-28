@@ -37,19 +37,19 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 **10/22/2018: Focus Group**
 The target of the meeting was to define an initial data model and architecture after told the requirements to the professors.
 
-**10/23/2018:**
+**10/23/2018: GitHub and Zenhub**
 This meeting we created the repository of GitHub, the issues in Zenhub and we distributed the issues beetwen the members of the group.
 
-**10/24/2018:**
+**10/24/2018: Navigation**
 This meeting we talk about the navigation of the first screens of the mock-up.
 
-**10/26/2018:**
+**10/26/2018: Poker scrum**
 This meeting we played "Poker scrum" and we put the estimated time of every issue in Zenhub.
 
-**10/27/2018:**
+**10/27/2018: Navigation**
 This meeting we talk and discuss about the flow and navigation of some pages of the mock-up.
 
-**10/28/2018:**
+**10/28/2018: Review of tasks**
 This meeting we checked and reviewed the different issues that each one had assigned.
 Hour of start: 19:10h
 Hour of finish: 20:24h

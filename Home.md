@@ -53,6 +53,18 @@ This meeting we talk and discuss about the flow and navigation of some pages of 
 This meeting we checked and reviewed the different issues that each one had assigned.
 Hour of start: 19:10h
 Hour of finish: 20:24h
+
+**10/29/2018: Review of mock-ups**
+This meeting we checked and reviewed the differents mock-up screens for this sprint 1.
+
+**10/30/2018: Screens in Android**
+This meeting we talked about the assignees of the differents tasks about the screens of the app in Android.
+
+**10/31/2018: Documentation**
+This meeting we reviewed the the done documentation until this moment.
+
+**11/3/2018: Review of all tasks**
+This meeting we checked and reviewed all the tasks that we had done until this moment (Documentation and screens of Android).
 ## Sprint Reviews
 
 ## Sprint Restrospective

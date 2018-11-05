@@ -15,6 +15,7 @@
 
 #### Spring Planing Overview
 
+![zenhub.png](https://images.zenhubusercontent.com/5a1d72538a75884b90891055/a63f96ea-877b-4e5d-8f75-703b6d3e7494)
 ![Zenhub](https://ibb.co/gouy3A)
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 

@@ -77,7 +77,7 @@ This meeting we checked and reviewed all the tasks that we had done until this m
 | Architecture |  Define activity schema, API, database |  [Yes] |
 | Data model |  Provide an initial data model identifying the main entities with their attributes and how the relations work. |  [Yes] |
 | Product backlog |  Estimate issues in product backlog, create sprint issues, estimate working time per issue, assign sprint issues    |  [Yes] |
-| Use cases |  Identify the main use cases for the mobile application, expected operations by the differ  |  [Yes] |
+| Use cases |  Identify the main use cases for the mobile application, expected operations by the different roles  |  [Yes] |
 | Navigation |  Define the basic navigation and create the starting mock-ups for the mobile application |  [Yes] |
 
 

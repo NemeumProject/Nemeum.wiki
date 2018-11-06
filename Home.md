@@ -66,15 +66,20 @@ This meeting we reviewed the the done documentation until this moment.
 **11/3/2018: Review of all tasks**
 This meeting we checked and reviewed all the tasks that we had done until this moment (Documentation and screens of Android).
 ## Sprint Reviews
-# Sprint Review Title (DD-MM-YYYY)
+# Sprint Review 1 (05-11-2018)
 
 ## Work Scheduled/Performed
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Overall Action 1 Title  | Task Description  |   [Yes/No] |
-| Overall Action 2 Title |  Task Description |  [Yes/No] |
-| Overall Action 3 Title |  Task Description |  [Yes/No] |
+| Set up a github repository  | Create the main repository for the project and add the team members and advisers  |   [Yes] |
+| Requirements |  Define, describe and explain the functional and no functional requirements, purpose, scope of the mobile application, marked-based, and customer needs, roles/profiles.   |  [Yes] |
+| Architecture |  Define activity schema, API, database |  [Yes] |
+| Data model |  Provide an initial data model identifying the main entities with their attributes and how the relations work. |  [Yes] |
+| Product backlog |  Estimate issues in product backlog, create sprint issues, estimate working time per issue, assign sprint issues    |  [Yes] |
+| Use cases |  Identify the main use cases for the mobile application, expected operations by the differ  |  [Yes] |
+| Navigation |  Define the basic navigation and create the starting mock-ups for the mobile application |  [Yes] |
+
 
 ## Burn-down Graph
 

@@ -38,14 +38,11 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 ## Agenda
 | Subject  | Task  | Owner | Description |
 |---|---|---|---|
-|Redefine Backlog|Prioritize and include new issues|Antonio |It is needed to include new issues for the Sprint 2 due to they have priority in comparison to other|
+|Redefine Backlog|Prioritize and include new issues|Antonio |It is needed to include new issues for the Sprint 2 due to they have priority in comparison to others|
 
 We created a list of issues and screens that need to be done for the Sprint 2 and they were distributed and assigned between the members of the team.
 
-## Actions
-| Type  | Description  | Owner | Deadline |
-|---|---|---|---|
-| D | Create and assign the issues for this sprint | All of the group | |
+
 
 
 ## Sprint Reviews

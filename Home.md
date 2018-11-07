@@ -66,48 +66,7 @@ This meeting we reviewed the the done documentation until this moment.
 **11/3/2018: Review of all tasks**
 This meeting we checked and reviewed all the tasks that we had done until this moment (Documentation and screens of Android).
 
-### Sprint Planing 2 (07-11-2018)
 
-| Assistant  | Role  |  
-|---|---|
-| Maju  | Android Developer  |   
-| Fran |  Android Developer |  
-| Antonio |  Scrum Master / Web Developer | 
-| Antony  | Android Developer  |   
-| Rafael |  Android Developer |    
-
-
-#### Spring Planing Overview
-
-
-Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
-
-| Team Member  | Overall Task Desription  |  
-|---|---|
-| Fran  | Navigation GUI |   
-| Rafael |  Navigation GUI |  
-| Antonio |  Web part |
-| Antony |  Navigation GUI | 
-| Maju |  Navigation GUI |   
-
-#### Daily Meetings
-# Daily Meeting: 07-11-2018
-
-| Assistant  | Role  |  
-|---|---|
-| Rafael  | Android Developer  |   
-| Antony |  Android Developer |  
-| Antonio |  Scrum Master / Web Developer |  
-
-## Problems/Difficulties
-| Problem  | Task  | Owner | Description |
-|---|---|---|---|
-
-
-## Actions
-| Type  | Description  | Owner | Deadline |
-|---|---|---|---|
-| D | Define the issues for Sprint 2 | Rafael/Antony/Antonio | |
 ## Sprint Reviews
 # Sprint Review 1 (05-11-2018)
 

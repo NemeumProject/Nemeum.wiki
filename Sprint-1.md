@@ -92,42 +92,45 @@ In the above graphic we can see that the team committed with the assigned tasks,
 
 ![velocity-tracking](https://user-images.githubusercontent.com/23583721/48166903-12149a00-e2b8-11e8-9b29-eb3136ede10b.jpg)
 
-In the velocity-tracking graphic 
+In the velocity-tracking graphic we can see that that we achieved the user stories involved for the first sprint, However next time we need to work constantly and specially at the beginning of the sprint. 
 
 ## Client Improvements 
 
-For the conclusions we need to reflect improvement points reflected by our customer. 
+The customers asked for the following improvements. 
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description |
+| Navigation | It needs to be functional between screens and no mock-ups  |  
+| Settings  |  The settings by each role should be include | 
+| Actions  |  Each button or drop-down list should be functional |
+
 #### Sprint Restrospective
 
-# Sprint Retrospective Title (YY-MM-YYYY)
+# Sprint Retrospective Title (05-11-2018)
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Maju  | Designer  |   
+| Fran |  Android Developer |  
+| Antonio |  Android Developer | 
+| Antony  | Team Leader  |   
+| Rafael |  Android Developer |  
 
 ## Retrospective Overview 
 
 | Team Member  | Issue Found  |  
 |---|---|
-| XXXXX  | Description of the identified issue in the team/management/development  |   
-| XXXXX |  Description of the identified issue in the team/management/development |  
-| XXXXX |  Description of the identified issue in the team/management/development |
+| Maju  | Some colors need to be aligned to the main pattern  |   
+| Rafael |  Resolution of icons needs to be improved|  
+| Antonio|  Some button in the main screen need to fit better |
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Description of the action to overcome the identified issues  |   
-| Action 2 |  Description of the action to overcome the identified issues  |  
-| Action 3 |  Description of the action to overcome the identified issues  |
+| Action 1  | Change the resolution for icons and define a standard measure.  |   
+| Action 2 |  Verify the correct use of colors from the resources folder in the android studio app  |  
+| Action 3 |  Check dimens.xml file on android studio for the app, change size and verify the buttons fit good on the main screen   |
 
 ## Next Sprint Team Organization
 
@@ -135,6 +138,6 @@ For the conclusions we need to reflect improvement points reflected by our custo
 |---|---|
 | Maju  | Android Developer  |   
 | Fran |  Android Developer |  
-| Antonio |  Scrum Master / Web Developer | 
+| Antonio |  Team Leader | 
 | Antony  | Android Developer  |   
 | Rafael |  Android Developer |  

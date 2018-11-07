@@ -27,7 +27,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | Antony |  Use Cases | 
 | Maju |  Navigation (GUI) |   
 
-## Daily Meetings
+#### Daily Meetings
 **10/20/2018: Creationg and editing of user stories**
   This meeting we checked the user stories created previously in class, these were edited and done to be included in the sprits.
 
@@ -68,7 +68,7 @@ This meeting we checked and reviewed all the tasks that we had done until this m
 ## Sprint Reviews
 # Sprint Review 1 (05-11-2018)
 
-## Work Scheduled/Performed
+#### Work Scheduled/Performed
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
@@ -81,7 +81,7 @@ This meeting we checked and reviewed all the tasks that we had done until this m
 | Navigation |  Define the basic navigation and create the starting mock-ups for the mobile application |  [Yes] |
 
 
-## Burn-down Graph
+#### Burn-down Graph
 
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
@@ -106,7 +106,7 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Client Improvement Action 1 | Task Description  |  
 | Client Improvement Action 2  |  Task Description | 
 | Client Improvement Action 3  |  Task Description |
-## Sprint Restrospective
+#### Sprint Restrospective
 
 # Sprint Retrospective Title (YY-MM-YYYY)
 

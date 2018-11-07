@@ -87,12 +87,12 @@ This meeting we checked and reviewed all the tasks that we had done until this m
 
 In the above graphic we can see that the team committed with the assigned tasks, but this time the worked time was far from the ideal line, even when it was a nice job we need to improve the closing time for the next sprint.
 
-## Brun-up (Velocity) Graph
+## Burn-up (Velocity) Graph
 
 
-[IMAGE GOES HERE]
+![velocity-tracking](https://user-images.githubusercontent.com/23583721/48166903-12149a00-e2b8-11e8-9b29-eb3136ede10b.jpg)
 
-[DESCRIPTION GOES HERE]
+In the velocity-tracking graphic 
 
 ## Client Improvements 
 

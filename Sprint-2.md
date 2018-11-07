@@ -48,7 +48,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 
 ## Sprint Reviews
-# Sprint Review 2 (05-11-2018)
+# Sprint Review 2 
 
 #### Work Scheduled/Performed
 

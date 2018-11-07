@@ -72,26 +72,23 @@ This meeting we checked and reviewed all the tasks that we had done until this m
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Set up a github repository  | Create the main repository for the project and add the team members and advisers  |   [Yes] |
-| Requirements |  Define, describe and explain the functional and no functional requirements, purpose, scope of the mobile application, marked-based, and customer needs, roles/profiles.   |  [Yes] |
-| Architecture |  Define activity schema, API, database |  [Yes] |
-| Data model |  Provide an initial data model identifying the main entities with their attributes and how the relations work. |  [Yes] |
-| Product backlog |  Estimate issues in product backlog, create sprint issues, estimate working time per issue, assign sprint issues    |  [Yes] |
-| Use cases |  Identify the main use cases for the mobile application, expected operations by the different roles  |  [Yes] |
-| Navigation |  Define the basic navigation and create the starting mock-ups for the mobile application |  [Yes] |
+| Set up a github repository  | Create the main repository for the project and add the team members and advisers  |   Yes |
+| Requirements |  Define, describe and explain the functional and no functional requirements, purpose, scope of the mobile application, marked-based, and customer needs, roles/profiles.   |  Yes |
+| Architecture |  Define activity schema, API, database |  Yes |
+| Data model |  Provide an initial data model identifying the main entities with their attributes and how the relations work. |  Yes |
+| Product backlog |  Estimate issues in product backlog, create sprint issues, estimate working time per issue, assign sprint issues    |  Yes |
+| Use cases |  Identify the main use cases for the mobile application, expected operations by the different roles  |  Yes |
+| Navigation |  Define the basic navigation and create the starting mock-ups for the mobile application |  Yes |
 
 
 #### Burn-down Graph
 
-*Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
-
-[IMAGE GOES HERE]
 ![burndown sprint1](https://user-images.githubusercontent.com/23583721/48150470-c993b700-e28c-11e8-9ad2-fa42b894be18.JPG)
-[DESCRIPTION GOES HERE]
 
+In the above graphic we can see that the team committed with the assigned tasks, but this time the worked time was far from the ideal line, even when it was a nice job we need to improve the closing time for the next sprint.
 
 ## Brun-up (Velocity) Graph
-*Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
+
 
 [IMAGE GOES HERE]
 

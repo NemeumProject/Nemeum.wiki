@@ -136,6 +136,8 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Maju  | Android Developer  |   
+| Fran |  Android Developer |  
+| Antonio |  Scrum Master / Web Developer | 
+| Antony  | Android Developer  |   
+| Rafael |  Android Developer |  

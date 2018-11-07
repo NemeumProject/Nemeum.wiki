@@ -1,6 +1,6 @@
 ## Sprint Planning
 
-### Sprint Planning 1 (23-10-2018)
+### Sprint Planning 2 (23-10-2018)
 
 | Assistant  | Role  |  
 |---|---|

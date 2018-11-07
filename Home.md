@@ -86,7 +86,7 @@ This meeting we checked and reviewed all the tasks that we had done until this m
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
 [IMAGE GOES HERE]
-
+![burndown sprint1](https://user-images.githubusercontent.com/23583721/48150470-c993b700-e28c-11e8-9ad2-fa42b894be18.JPG)
 [DESCRIPTION GOES HERE]
 
 

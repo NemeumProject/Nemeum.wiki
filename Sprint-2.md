@@ -4,10 +4,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Rafael  | Designer  |   
+| Rafael  | Android Developer |   
 | Maju |  Android Developer |  
 | Antony |  Android Developer |  
-| Antonio | Scrum Master / Web Developer | 
+| Antonio | Team Leader | 
 | Fran | Android Developer  |   
 
 
@@ -20,7 +20,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | Team Member  | Overall Task Desription  |  
 |---|---|
 | Fran  | Navigation GUI  |   
-| Rafael |  Mock-Up |  
+| Rafael |  Navigation GUI |  
 | Antonio |  Web part |
 | Antony |  Navigation GUI | 
 | Maju |  Navigation GUI |   
@@ -30,16 +30,16 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Assistant  | Role  |  
 |---|---|
-| Rafael  | Designer  |   
-| Maju |  Android Developer |  
+| Rafael  | Android Developer  |   
 | Antony |  Android Developer |  
-| Antonio | Scrum Master / Web Developer | 
-| Fran | Android Developer  |  
+| Antonio | Team Leader | 
 
-## Problems/Difficulties
-| Problem  | Task  | Owner | Description |
-|---|---|---|---|
 
+## Agenda
+| Subject  | Task  | Owner | Description |
+|Redefine Backlog|Prioritize and include new issues|Antonio |It is needed to include new issues for the Sprint 2 due to they have priority in comparison to other|
+
+We created a list of issues and screens that need to be done for the Sprint 2 and they were distributed and assigned between the members of the team.
 
 ## Actions
 | Type  | Description  | Owner | Deadline |

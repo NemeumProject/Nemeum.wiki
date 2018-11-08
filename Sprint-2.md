@@ -4,7 +4,7 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Rafael  | Android Developer |   
+| Rafael  | Designer |   
 | Maju |  Android Developer |  
 | Antony |  Android Developer |  
 | Antonio | Team Leader | 

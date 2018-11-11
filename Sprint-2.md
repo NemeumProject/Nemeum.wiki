@@ -42,7 +42,41 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 We created a list of issues and screens that need to be done for the Sprint 2 and they were distributed and assigned between the members of the team.
 
+# Daily Meeting: 09-11-2018
 
+| Assistant  | Role  |  
+|---|---|
+| Rafael  | Android Developer  |   
+| Antony |  Android Developer |  
+| Antonio | Team Leader | 
+| Maju | Android Developer | 
+| Fran | Android Developer |
+
+
+## Agenda
+| Subject  | Task  | Owner | Description |
+|---|---|---|---|
+| Features | Ask for different features | Maju |Maju asked to the group which features should have the settings screen and we discuss about it. |
+
+# Daily Meeting: 11-11-2018
+
+| Assistant  | Role  |  
+|---|---|
+| Rafael  | Android Developer  |   
+| Antony |  Android Developer |  
+| Antonio | Team Leader | 
+| Maju | Android Developer | 
+
+
+## Agenda
+| Subject  | Task  | Owner | Description |
+|---|---|---|---|
+| Check the work | Zenhub and Web | Antonio |Check the work that have done the member of the group and move the issues of Zenhub and show to the group the work in the web part |
+| Check the work |Screens and mock-ups| Maju |Show to the group the screens in Android that he have done and the mock-ups |
+| Check the work |Screens and mock-ups| Antony |Show to the group the screens in Android that he have done and the mock-ups |
+| Check the work |Screens and mock-ups| Rafael |Show to the group the screens in Android that he have done and the mock-ups |
+
+In conclusion, we checked the work that we have done until the meeting and we redistributed the Zenhub and the issues.
 
 
 ## Sprint Reviews

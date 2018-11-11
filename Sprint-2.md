@@ -67,11 +67,13 @@ We created a list of issues and screens that need to be done for the Sprint 2 an
 | Antonio | Team Leader | 
 | Maju | Android Developer | 
 
+Hour of start: 19:30h
+Hour of finish: 20:25h
 
 ## Agenda
 | Subject  | Task  | Owner | Description |
 |---|---|---|---|
-| Check the work | Zenhub and Web | Antonio |Check the work that have done the member of the group and move the issues of Zenhub and show to the group the work in the web part |
+| Check the work | Zenhub and Web | Antonio |Check the work that have done the members of the group, move the issues of Zenhub and show to the group the work in the web part |
 | Check the work |Screens and mock-ups| Maju |Show to the group the screens in Android that he have done and the mock-ups |
 | Check the work |Screens and mock-ups| Antony |Show to the group the screens in Android that he have done and the mock-ups |
 | Check the work |Screens and mock-ups| Rafael |Show to the group the screens in Android that he have done and the mock-ups |

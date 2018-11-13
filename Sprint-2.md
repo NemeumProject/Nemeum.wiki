@@ -80,6 +80,19 @@ Hour of finish: 20:25h
 
 In conclusion, we checked the work that we have done until the meeting and we redistributed the Zenhub and the issues.
 
+# Daily Meeting: 12-11-2018
+
+| Assistant  | Role  |  
+|---|---|
+| Rafael  | Android Developer  |   
+| Antony |  Android Developer |  
+| Maju | Android Developer | 
+
+## Agenda
+| Subject  | Task  | Owner | Description |
+|---|---|---|---|
+| Check the work | Problem of dependencies | Maju | We helped to Maju because he needed help about how to integrate a screen done by him with a screen done by other member team
+
 
 ## Sprint Reviews
 # Sprint Review 2 

@@ -93,6 +93,18 @@ In conclusion, we checked the work that we have done until the meeting and we re
 |---|---|---|---|
 | Check the work | Problem of dependencies | Maju | We helped to Maju because he needed help about how to integrate a screen done by him with a screen done by other member team
 
+# Daily Meeting: 13-11-2018
+
+| Assistant  | Role  |  
+|---|---|
+| Rafael  | Android Developer  |   
+| Antony |  Android Developer |  
+| Antonio | Team leader | 
+
+## Agenda
+| Subject  | Task  | Owner | Description |
+|---|---|---|---|
+| Database | Connect to the database | Rafael, Antony and Antonio | We have created the DataSource and we have connected the JBoss's project with the Nemeum Database in PostgreSQL.
 
 ## Sprint Reviews
 # Sprint Review 2 

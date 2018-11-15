@@ -106,6 +106,19 @@ In conclusion, we checked the work that we have done until the meeting and we re
 |---|---|---|---|
 | Database | Connect to the database | Rafael, Antony and Antonio | We have created the DataSource and we have connected the JBoss's project with the Nemeum Database in PostgreSQL.
 
+# Daily Meeting: 14-11-2018
+
+| Assistant  | Role  |  
+|---|---|
+| Maju  | Android Developer  |   
+| Antony |  Android Developer |  
+| Antonio | Team leader | 
+
+## Agenda
+| Subject  | Task  | Owner | Description |
+|---|---|---|---|
+| Settings  | Define the features for the settings in the APP | Maju, Antony and Antonio | We have decide as initial settings for the app the following features: Language, Notification, Version/update, about us .
+
 ## Sprint Reviews
 # Sprint Review 2 
 

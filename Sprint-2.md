@@ -119,6 +119,35 @@ In conclusion, we checked the work that we have done until the meeting and we re
 |---|---|---|---|
 | Settings  | Define the features for the settings in the APP | Maju, Antony and Antonio | We have decide as initial settings for the app the following features: Language, Notification, Version/update, about us .
 
+# Daily Meeting: 18-11-2018
+
+| Assistant  | Role  |  
+|---|---|
+| Rafael | Android Developer
+| Maju  | Android Developer  |   
+| Antony |  Android Developer |  
+| Antonio | Team leader | 
+
+## Agenda
+| Subject  | Task  | Owner | Description |
+|---|---|---|---|
+| Check | Check the tasks | Rafael, Maju, Antony and Antonio | 
+They told us that it was possible that a member of the group was going to abandon the project, so we redistributed the tasks assigned to this member.
+
+# Daily Meeting: 18-11-2018
+
+| Assistant  | Role  |  
+|---|---|
+| Rafael | Android Developer
+| Maju  | Android Developer  |   
+| Antony |  Android Developer |  
+| Antonio | Team leader | 
+
+## Agenda
+| Subject  | Task  | Owner | Description |
+|---|---|---|---|
+| Tasks | Check tasks | Rafael, Maju, Antony and Antonio | Each one of us showwed to the rest of the group the tasks we have done until this day.
+
 ## Sprint Reviews
 # Sprint Review 2 
 

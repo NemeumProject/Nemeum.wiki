@@ -119,7 +119,7 @@ In conclusion, we checked the work that we have done until the meeting and we re
 |---|---|---|---|
 | Settings  | Define the features for the settings in the APP | Maju, Antony and Antonio | We have decide as initial settings for the app the following features: Language, Notification, Version/update, about us .
 
-# Daily Meeting: 18-11-2018
+# Daily Meeting: 15-11-2018
 
 | Assistant  | Role  |  
 |---|---|
@@ -131,8 +131,7 @@ In conclusion, we checked the work that we have done until the meeting and we re
 ## Agenda
 | Subject  | Task  | Owner | Description |
 |---|---|---|---|
-| Check | Check the tasks | Rafael, Maju, Antony and Antonio | 
-They told us that it was possible that a member of the group was going to abandon the project, so we redistributed the tasks assigned to this member.
+| Check | Check the tasks | Rafael, Maju, Antony and Antonio | They told us that it was possible that a member of the group was going to abandon the project, so we redistributed the tasks assigned to this member.
 
 # Daily Meeting: 18-11-2018
 

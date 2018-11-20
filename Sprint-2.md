@@ -158,19 +158,16 @@ In conclusion, we checked the work that we have done until the meeting and we re
 
 #### Burn-down Graph
 
-*Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
+![burdown.png](https://images.zenhubusercontent.com/5a1d72538a75884b90891055/815e621d-050e-4cc6-b1a4-1e22705d7112)
 
-[IMAGE GOES HERE]
-
-[DESCRIPTION GOES HERE]
-
+In the above graphic we can see that the team committed with the assigned tasks. In comparation with the first sprint, we have been more regular in our work except in the initial days because we had another projects to attend.
 
 ## Brun-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![velocity.png](https://images.zenhubusercontent.com/5a1d72538a75884b90891055/a6a2ef8c-edab-422d-ab1f-e5f07530298b)
 
-[DESCRIPTION GOES HERE]
+We achieved the issues involved for the second sprint, but we have had a problem with the ZenHub because we created an issues for the web part and then, we deleted it but in the Zenhub is not reflected this deleted issues.
 
 ## Client Improvements 
 
@@ -178,36 +175,40 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description |
+| Navigation | It needs to be functional between all screens  |  
+| Validations  |  It needs to validate the field inputs of the user | 
 #### Sprint Restrospective
 
-# Sprint Retrospective Title (YY-MM-YYYY)
+# Sprint Retrospective Title (20-11-2018)
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Maju  | Design  |   
+| Rafael |  Android Developer |  
+| Antony |  Android Developer |  
+| Antonio |  Scrum master |
 
 ## Retrospective Overview 
 
 | Team Member  | Issue Found  |  
 |---|---|
-| XXXXX  | Description of the identified issue in the team/management/development  |   
-| XXXXX |  Description of the identified issue in the team/management/development |  
-| XXXXX |  Description of the identified issue in the team/management/development |
+| Rafael  | Needs improvement in Google Maps activity |   
+| Rafael |  Needs to put the Android resources in the respectives archives |  
+| Antony |  Needs to put some action to the buttons click |
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Description of the action to overcome the identified issues  |   
-| Action 2 |  Description of the action to overcome the identified issues  |  
-| Action 3 |  Description of the action to overcome the identified issues  |
+| Action 1  | Put the resources in the correctly archives |   
+| Action 2 |  Put the functionality in some buttons of the app  |  
+| Action 3 |  Put validations in the user's input  |
 
 ## Next Sprint Team Organization
 
 | Assistant  | Role  |  
 |---|---|
+| Maju  | Android Developer  |   
+| Rafael |  Scrum Master |  
+| Antony |  Designer |  
+| Antonio |  Web services |

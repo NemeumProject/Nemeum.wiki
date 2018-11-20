@@ -153,6 +153,7 @@ In conclusion, we checked the work that we have done until the meeting and we re
 #### Work Scheduled/Performed
 
 | Action  | Brief Description  | Completed  
+|---|---|---|
 |Redefine the screens|Redefine the screens that in the first sprint were not finished|Yes|
 |Screens sprint 2|Develop the scheduled screens for this sprint|Yes|
 

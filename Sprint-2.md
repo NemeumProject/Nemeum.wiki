@@ -194,17 +194,14 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Rafael  | Needs improvement in Google Maps activity |   
-| Rafael |  Needs to put the Android resources in the respectives archives |  
-| Antony |  Needs to put some action to the buttons click |
+| All the team | Be more regularly with the work |    
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Put the resources in the correctly archives |   
-| Action 2 |  Put the functionality in some buttons of the app  |  
-| Action 3 |  Put validations in the user's input  |
+| Action 1  | Be more regularly with the work |   
+| Action 2 |  Work more hard in the the start of the sprint  |  
 
 ## Next Sprint Team Organization
 

@@ -7,3 +7,6 @@
 ## Sprint 2
 
 [Sprint 2](https://github.com/NemeumProject/Nemeum/wiki/Sprint-2)
+
+## Sprint 4
+[Sprint 4](https://github.com/NemeumProject/Nemeum/wiki/Sprint-4)

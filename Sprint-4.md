@@ -34,5 +34,5 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 |---|---|---|---|
 | T | GET Done + Continuing rest operations | Antonio | 15-12-2018|
 | T | Local Database (initial research for development) | Antony | 15-12-2018|
-| T | Username on top page + help Rafael on Layout (register) development | Maju | 10-12-2018|
-| T | Register layout to better read information | Rafael | 10-12-2018|
+| T | Username on top page + help Rafael on Layout (register) development | Maju | 13-12-2018|
+| T | Register layout to better read information | Rafael | 13-12-2018|

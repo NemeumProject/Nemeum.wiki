@@ -20,3 +20,19 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | Maju | Android development |
 | Rafael | Android Development |
 
+# Daily Meeting: 12-12-2018
+
+| Assistant  | Role  |  
+|---|---|
+| Antonio | Develop services to connect android and database |   
+| Antony |  Local Database |  
+| Maju | Android development |
+| Rafael | Android Development |  
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | GET Done + Continuing rest operations | Antonio | 15-12-2018|
+| T | Local Database (initial research for development) | Antony | 15-12-2018|
+| T | Username on top page + help Rafael on Layout (register) development | Maju | 10-12-2018|
+| T | Register layout to better read information | Rafael | 10-12-2018|

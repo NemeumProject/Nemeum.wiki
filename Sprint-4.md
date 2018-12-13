@@ -36,3 +36,20 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | T | Local Database (initial research for development) | Antony | 15-12-2018|
 | T | Username on top page + help Rafael on Layout (register) development | Maju | 13-12-2018|
 | T | Register layout to better read information | Rafael | 13-12-2018|
+
+# Daily Meeting: 13-12-2018
+
+| Assistant  | Role  |  
+|---|---|
+| Antonio | Develop services to connect android and database |   
+| Antony |  Local Database |  
+| Maju | Android development |
+| Rafael | Android Development |  
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | GET Done + Continuing rest operations | Antonio | 15-12-2018|
+| T | Local Database (initial research for development) + flow modification | Antony | 15-12-2018|
+| T | Username on top page  | Maju | 13-12-2018|
+| T | Resize the scrollview with the keyboard | Rafael | 15-12-2018|

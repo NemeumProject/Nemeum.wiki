@@ -55,8 +55,8 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | T | Resize the scrollview with the keyboard | Rafael | 15-12-2018|
 
 # WeeklyMeeting: 16-12-2018
-Start: 19.00 End: 21.00
-/nDescription: To make the content of slides that we should provide to Natalia on Tuesday, to evaluate our work in the previous week, to plan our work for the next week, so this is the our plan for next week resulting from meeting
+## Start: 19.00 End: 21.00
+Description: To make the content of slides that we should provide to Natalia on Tuesday, to evaluate our work in the previous week, to plan our work for the next week, so this is the our plan for next week resulting from meeting
 
 | Assistant  | Role  |  
 |---|---|

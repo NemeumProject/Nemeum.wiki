@@ -72,3 +72,7 @@ Description: To make the content of slides that we should provide to Natalia on 
 | T | Local Database (initial research for development) + flow modification | Antony | 21-12-2018|
 | T | Make the booking works for every user and creating slides for financial strategy | Maju | 21-12-2018|
 | T | Make Search Event & Post Event works completely | Rafael | 21-12-2018|
+
+# DailyMeeting: 17-12-2018
+## Start: 19.00 End: 20.00
+Description: Discuss about the progress of our apps and financial strategy presentation.

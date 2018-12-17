@@ -75,4 +75,5 @@ Description: To make the content of slides that we should provide to Natalia on 
 
 # DailyMeeting: 17-12-2018
 ## Start: 19.00 End: 20.00
+Member: Maju, Antony, Rafael,and Antonio
 Description: Discuss about the progress of our apps and financial strategy presentation.

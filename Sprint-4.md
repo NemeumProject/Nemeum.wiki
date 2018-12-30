@@ -84,3 +84,22 @@ Description: To make the content of slides that we should provide to Natalia on 
 | Rafael | Android Development | 
 
 Description: Discuss about the progress of our apps and financial strategy presentation.
+
+# WeeklyMeeting: 23-12-2018
+## Start: 19.00 End: 21.00
+Description: To evaluate our works on the previous week and reassigned new issue.
+
+| Assistant  | Role  |  
+|---|---|
+| Antonio | Develop services to connect android and database |   
+| Antony |  Local Database |  
+| Maju | Android development & Leader |
+| Rafael | Android Development | 
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Make Search Trainer & Post Trainer works completely | Maju| 30-12-2018|
+| T | Local Database (initial research for development) + flow modification | Antony | 30-12-2018|
+| T | Create the server for service part | Antonio| 30-12-2018|
+| T | Make Search Event & Post Event works completely | Rafael | 30-12-2018|

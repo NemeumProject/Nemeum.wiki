@@ -103,3 +103,41 @@ Description: To evaluate our works on the previous week and reassigned new issue
 | T | Local Database (initial research for development) + flow modification | Antony | 30-12-2018|
 | T | Create the server for service part | Antonio| 30-12-2018|
 | T | Make Search Event & Post Event works completely | Rafael | 30-12-2018|
+
+# WeeklyMeeting: 30-12-2018
+## Start: 19.00 End: 21.00
+Description: To evaluate our works on the previous week and reassigned new issue.
+
+| Assistant  | Role  |  
+|---|---|
+| Antonio | Develop services to connect android and database |   
+| Antony |  Android Developer |  
+| Maju | Android development & Leader |
+| Rafael | Android Development | 
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Make Booking Screen & Evaluate all screen & Repair XML Mistakes | Maju| 06-01-2019|
+| T | flow modification & Evaluate all Screen | Antony | 06-01-2019|
+| T | Create the server for service part and make it connected with android apps| Antonio| 06-01-2019|
+| T | Create List of Booking and make it connected with server | Rafael | 06-01-2019|
+
+# WeeklyMeeting: 06-01-2018
+## Start: 19.00 End: 21.00
+Description: To evaluate our works on the previous week and reassigned new issue.
+
+| Assistant  | Role  |  
+|---|---|
+| Antonio | Develop services to connect android and database |   
+| Antony |  Android Developer |  
+| Maju | Android development & Leader |
+| Rafael | Android Development | 
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Evaluate Apps & Evaluate all screen & Repair XML Mistakes | Maju| 13-01-2019|
+| T | Finishing MyActivity list & Evaluate all Screen | Antony | 13-01-2019|
+| T | Create the server for service part and make it connected with android apps| Antonio| 13-01-2019|
+| T | Create List of Booking and make it connected with server + Finishing | Rafael | 13-01-2019|

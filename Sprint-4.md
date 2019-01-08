@@ -137,7 +137,7 @@ Description: To evaluate our works on the previous week and reassigned new issue
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Evaluate Apps & Evaluate all screen & Repair XML Mistakes | Maju| 13-01-2019|
-| T | Finishing MyActivity list & Evaluate all Screen | Antony | 13-01-2019|
-| T | Create the server for service part and make it connected with android apps| Antonio| 13-01-2019|
-| T | Create List of Booking and make it connected with server + Finishing | Rafael | 13-01-2019|
+| T | Evaluate Apps & Evaluate all screen & Repair XML Mistakes | Maju| 08-01-2019|
+| T | Finishing MyActivity list & Evaluate all Screen | Antony | 08-01-2019|
+| T | Create the server for service part and make it connected with android apps and put style on web| Antonio| 08-01-2019|
+| T | Create List of Booking and make it connected with server + Finishing | Rafael | 08-01-2019|
